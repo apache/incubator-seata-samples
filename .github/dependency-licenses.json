@@ -103,6 +103,13 @@
       "reason": "License declared by the published POM or its parent."
     },
     {
+      "name": "com.fasterxml.jackson.datatype:jackson-datatype-jdk8",
+      "version": "2.18.12",
+      "license": "Apache-2.0",
+      "source": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/datatype/jackson-datatype-jdk8/2.18.12/jackson-datatype-jdk8-2.18.12.jar",
+      "reason": "The published JAR's META-INF/LICENSE declares Apache License 2.0."
+    },
+    {
       "name": "com.fasterxml.jackson.datatype:jackson-datatype-jsr310",
       "version": "2.13.3",
       "license": "Apache-2.0",
@@ -119,6 +126,13 @@
       "version": "2.18.12",
       "license": "Apache-2.0",
       "source": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/datatype/jackson-datatype-jsr310/2.18.12/jackson-datatype-jsr310-2.18.12.jar"
+    },
+    {
+      "name": "com.fasterxml.jackson.module:jackson-module-parameter-names",
+      "version": "2.18.12",
+      "license": "Apache-2.0",
+      "source": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/module/jackson-module-parameter-names/2.18.12/jackson-module-parameter-names-2.18.12.jar",
+      "reason": "The published JAR's META-INF/LICENSE declares Apache License 2.0."
     },
     {
       "name": "com.h2database:h2",
