@@ -15,6 +15,9 @@
     limitations under the License.
 -->
 
+这些示例属于 Apache Seata（孵化中）。项目正在 Apache 软件基金会孵化，尚未获得
+ASF 的全面认可。请阅读[孵化声明](../../DISCLAIMER)。
+
 在Dubbo中可以使用Seata来实现分布式事务功能
 
 ## 开始之前
