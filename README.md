@@ -17,6 +17,8 @@
 
 # Apache Seata (incubating) Java Samples
 
+**English** | [简体中文](README_CN.md)
+
 These examples show how Java applications start a distributed transaction and what happens when a participant fails. To see both outcomes in one run, start with the Spring Saga example below. To explore a particular transaction mode or framework, use the [sample directory](#sample-directory).
 
 ## Quick start: run a Saga and see it compensate
