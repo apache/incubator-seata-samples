@@ -1,0 +1,93 @@
+{
+  "licenses": [
+    {
+      "name": "org.slf4j:slf4j-api",
+      "version": "1.7.32",
+      "license": "MIT",
+      "source": "https://www.slf4j.org/license.html"
+    },
+    {
+      "name": "ch.qos.logback:logback-classic",
+      "version": "1.2.13",
+      "license": "EPL-1.0 OR LGPL-2.1-only",
+      "source": "https://github.com/qos-ch/logback/blob/v_1.2.13/LICENSE.txt"
+    },
+    {
+      "name": "ch.qos.logback:logback-core",
+      "version": "1.2.13",
+      "license": "EPL-1.0 OR LGPL-2.1-only",
+      "source": "https://github.com/qos-ch/logback/blob/v_1.2.13/LICENSE.txt"
+    },
+    {
+      "name": "org.antlr:antlr4",
+      "version": "4.8",
+      "license": "BSD-3-Clause",
+      "source": "https://github.com/antlr/antlr4/blob/4.8/LICENSE.txt"
+    },
+    {
+      "name": "org.antlr:antlr4-runtime",
+      "version": "4.8",
+      "license": "BSD-3-Clause",
+      "source": "https://github.com/antlr/antlr4/blob/4.8/LICENSE.txt"
+    },
+    {
+      "name": "org.antlr:antlr-runtime",
+      "version": "3.5.2",
+      "license": "BSD-3-Clause",
+      "source": "https://www.antlr3.org/license.html"
+    },
+    {
+      "name": "org.antlr:ST4",
+      "version": "4.3",
+      "license": "BSD-3-Clause",
+      "source": "https://github.com/antlr/stringtemplate4/blob/4.3/LICENSE.txt"
+    },
+    {
+      "name": "net.bytebuddy:byte-buddy",
+      "version": "1.14.15",
+      "license": "Apache-2.0 AND BSD-3-Clause",
+      "source": "https://repo.maven.apache.org/maven2/net/bytebuddy/byte-buddy/1.14.15/byte-buddy-1.14.15.jar"
+    },
+    {
+      "name": "org.abego.treelayout:org.abego.treelayout.core",
+      "version": "1.0.3",
+      "license": "BSD-3-Clause",
+      "source": "https://repo.maven.apache.org/maven2/org/abego/treelayout/org.abego.treelayout.core/1.0.3/org.abego.treelayout.core-1.0.3.pom"
+    },
+    {
+      "name": "org.glassfish:javax.json",
+      "version": "1.0.4",
+      "license": "CDDL-1.1",
+      "source": "https://repo.maven.apache.org/maven2/org/glassfish/json/1.0.4/json-1.0.4.pom"
+    },
+    {
+      "name": "com.ibm.icu:icu4j",
+      "version": "61.1",
+      "license": "ICU",
+      "source": "https://repo.maven.apache.org/maven2/com/ibm/icu/icu4j/61.1/icu4j-61.1.pom"
+    }
+  ],
+  "excludes": [
+    {
+      "name": "aopalliance:aopalliance",
+      "version": "1.0",
+      "recursive": false,
+      "source": "https://aopalliance.sourceforge.net/",
+      "reason": "The authors dedicate AOP Alliance to the public domain; License Eye has no Public Domain compatibility entry. This is a manual license review, not a replacement license."
+    },
+    {
+      "name": "mysql:mysql-connector-java",
+      "version": "8.0.28",
+      "recursive": false,
+      "source": "https://www.apache.org/legal/resolved.html#optional",
+      "reason": "Externally downloaded JDBC driver used only by the optional MySQL examples; not bundled in the source tree. GPL driver binaries must not be included in an ASF distribution."
+    },
+    {
+      "name": "com.mysql:mysql-connector-j",
+      "version": "8.0.31",
+      "recursive": false,
+      "source": "https://www.apache.org/legal/resolved.html#optional",
+      "reason": "Externally downloaded JDBC driver used only by the optional MySQL examples; not bundled in the source tree. GPL driver binaries must not be included in an ASF distribution."
+    }
+  ]
+}

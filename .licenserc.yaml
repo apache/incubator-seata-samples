@@ -17,6 +17,8 @@
 #
 
 header:
+  # Markdown issue templates put their license after GitHub's YAML front matter.
+  license-location-threshold: 200
   license:
     spdx-id: Apache-2.0
     copyright-owner: Apache Software Foundation
@@ -41,8 +43,8 @@ header:
     - 'NOTICE'
     - 'DISCLAIMER'
     - '**/*.json'
-    - '.github/**'
+    # GitHub's MIT-licensed template is checked separately.
+    - '.github/workflows/codeql-analysis.yml'
   comment: on-failure
-dependency:
-  files:
-    - pom.xml
+
+# Dependency checks discover all tracked POMs in .github/scripts/check_licenses.py.

@@ -15,6 +15,19 @@
     limitations under the License.
 -->
 
+# Apache Seata (Incubating) Samples
+
+Apache Seata (incubating) is an effort undergoing incubation at the Apache
+Software Foundation (ASF), sponsored by the Apache Incubator PMC.
+
+Incubation is required of all newly accepted projects until a further review
+indicates that the infrastructure, communications, and decision making process
+have stabilized in a manner consistent with other successful ASF projects.
+
+While incubation status is not necessarily a reflection of the completeness
+or stability of the code, it does indicate that the project has yet to be
+fully endorsed by the ASF. See [DISCLAIMER](DISCLAIMER).
+
 # samples code specification
 
 ##  Directory Structure
@@ -34,6 +47,9 @@ naming with framework: spring-nacos-seata, springboot-naocs-zk-seata ...
 ## dependency
 
 pom: The dependencies of each sample should be independent and should not depend on the dependencies of the parent pom of seata samples.
+
+For dependency licensing and the restrictions on distributing MySQL-based sample
+binaries, see [source license checks](.github/LICENSE-CHECKS.md#dependency-coverage-and-review).
 
 
 

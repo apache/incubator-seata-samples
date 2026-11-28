@@ -1,3 +1,7 @@
+# Copyright (c) 2020 GitHub
+# SPDX-License-Identifier: MIT
+# Derived from actions/starter-workflows; see LICENSE for the full license.
+#
 # For most projects, this workflow file will not need changing; you simply need
 # to commit it to your repository.
 #

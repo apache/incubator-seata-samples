@@ -15,6 +15,10 @@
     limitations under the License.
 -->
 
+These examples are part of Apache Seata (Incubating), which is undergoing
+incubation at the Apache Software Foundation and has not yet been fully endorsed
+by the ASF. See the [incubation disclaimer](../DISCLAIMER).
+
 ## Seata E2E Test Quick Start
 ### Prepare test dependency framework.
 E2E testing depends on the third-party testing framework [apache/skywalking-infra-e2e](https://github.com/apache/skywalking-infra-e2e). If Go is already installed in your environment, you can use the following command for installation:
