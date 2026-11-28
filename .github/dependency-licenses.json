@@ -1,10 +1,22 @@
 {
   "licenses": [
     {
-      "name": "org.slf4j:slf4j-api",
-      "version": "1.7.32",
-      "license": "MIT",
-      "source": "https://www.slf4j.org/license.html"
+      "name": "ch.qos.logback:logback-classic",
+      "version": "1.1.11",
+      "license": "EPL-1.0 OR LGPL-2.1-only",
+      "source": "https://github.com/qos-ch/logback/blob/v_1.1.11/LICENSE.txt"
+    },
+    {
+      "name": "ch.qos.logback:logback-classic",
+      "version": "1.2.11",
+      "license": "EPL-1.0 OR LGPL-2.1-only",
+      "source": "https://github.com/qos-ch/logback/blob/v_1.2.11/LICENSE.txt"
+    },
+    {
+      "name": "ch.qos.logback:logback-classic",
+      "version": "1.2.12",
+      "license": "EPL-1.0 OR LGPL-2.1-only",
+      "source": "https://github.com/qos-ch/logback/blob/v_1.2.12/LICENSE.txt"
     },
     {
       "name": "ch.qos.logback:logback-classic",
@@ -14,33 +26,175 @@
     },
     {
       "name": "ch.qos.logback:logback-core",
+      "version": "1.1.11",
+      "license": "EPL-1.0 OR LGPL-2.1-only",
+      "source": "https://github.com/qos-ch/logback/blob/v_1.1.11/LICENSE.txt"
+    },
+    {
+      "name": "ch.qos.logback:logback-core",
+      "version": "1.2.11",
+      "license": "EPL-1.0 OR LGPL-2.1-only",
+      "source": "https://github.com/qos-ch/logback/blob/v_1.2.11/LICENSE.txt"
+    },
+    {
+      "name": "ch.qos.logback:logback-core",
+      "version": "1.2.12",
+      "license": "EPL-1.0 OR LGPL-2.1-only",
+      "source": "https://github.com/qos-ch/logback/blob/v_1.2.12/LICENSE.txt"
+    },
+    {
+      "name": "ch.qos.logback:logback-core",
       "version": "1.2.13",
       "license": "EPL-1.0 OR LGPL-2.1-only",
       "source": "https://github.com/qos-ch/logback/blob/v_1.2.13/LICENSE.txt"
     },
     {
-      "name": "org.antlr:antlr4",
-      "version": "4.8",
-      "license": "BSD-3-Clause",
-      "source": "https://github.com/antlr/antlr4/blob/4.8/LICENSE.txt"
+      "name": "com.alibaba.spring:spring-context-support",
+      "version": "1.0.11",
+      "license": "Apache-2.0",
+      "source": "https://repo.maven.apache.org/maven2/com/alibaba/spring/spring-context-support/1.0.11/spring-context-support-1.0.11-sources.jar"
     },
     {
-      "name": "org.antlr:antlr4-runtime",
-      "version": "4.8",
-      "license": "BSD-3-Clause",
-      "source": "https://github.com/antlr/antlr4/blob/4.8/LICENSE.txt"
+      "name": "com.alibaba.spring:spring-context-support",
+      "version": "1.0.8",
+      "license": "Apache-2.0",
+      "source": "https://repo.maven.apache.org/maven2/com/alibaba/spring/spring-context-support/1.0.8/spring-context-support-1.0.8-sources.jar"
     },
     {
-      "name": "org.antlr:antlr-runtime",
-      "version": "3.5.2",
-      "license": "BSD-3-Clause",
-      "source": "https://www.antlr3.org/license.html"
+      "name": "com.alipay.sofa.common:log-sofa-boot-starter",
+      "version": "1.0.19",
+      "license": "Apache-2.0",
+      "source": "https://repo.maven.apache.org/maven2/com/alipay/sofa/common/sofa-common-tools-parent/1.0.19/sofa-common-tools-parent-1.0.19.pom",
+      "reason": "License declared by the published POM or its parent."
     },
     {
-      "name": "org.antlr:ST4",
-      "version": "4.3",
-      "license": "BSD-3-Clause",
-      "source": "https://github.com/antlr/stringtemplate4/blob/4.3/LICENSE.txt"
+      "name": "com.alipay.sofa.common:sofa-common-tools",
+      "version": "1.0.19",
+      "license": "Apache-2.0",
+      "source": "https://repo.maven.apache.org/maven2/com/alipay/sofa/common/sofa-common-tools-parent/1.0.19/sofa-common-tools-parent-1.0.19.pom",
+      "reason": "License declared by the published POM or its parent."
+    },
+    {
+      "name": "com.alipay.sofa.lookout:lookout-api",
+      "version": "1.5.2",
+      "license": "Apache-2.0",
+      "source": "https://repo.maven.apache.org/maven2/com/alipay/sofa/lookout/lookout-client-parent/1.5.2/lookout-client-parent-1.5.2.pom",
+      "reason": "License declared by the published POM or its parent."
+    },
+    {
+      "name": "com.fasterxml.jackson.core:jackson-annotations",
+      "version": "2.8.0",
+      "license": "Apache-2.0",
+      "source": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/jackson-parent/2.8/jackson-parent-2.8.pom",
+      "reason": "License declared by the published POM or its parent."
+    },
+    {
+      "name": "com.fasterxml.jackson.core:jackson-core",
+      "version": "2.8.11",
+      "license": "Apache-2.0",
+      "source": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/jackson-parent/2.8/jackson-parent-2.8.pom",
+      "reason": "License declared by the published POM or its parent."
+    },
+    {
+      "name": "com.fasterxml.jackson.core:jackson-databind",
+      "version": "2.8.11.2",
+      "license": "Apache-2.0",
+      "source": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/jackson-parent/2.8/jackson-parent-2.8.pom",
+      "reason": "License declared by the published POM or its parent."
+    },
+    {
+      "name": "com.fasterxml.jackson.datatype:jackson-datatype-jsr310",
+      "version": "2.13.3",
+      "license": "Apache-2.0",
+      "source": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/datatype/jackson-datatype-jsr310/2.13.3/jackson-datatype-jsr310-2.13.3-sources.jar"
+    },
+    {
+      "name": "com.fasterxml.jackson.datatype:jackson-datatype-jsr310",
+      "version": "2.13.5",
+      "license": "Apache-2.0",
+      "source": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/datatype/jackson-datatype-jsr310/2.13.5/jackson-datatype-jsr310-2.13.5-sources.jar"
+    },
+    {
+      "name": "com.h2database:h2",
+      "version": "2.2.220",
+      "license": "MPL-2.0 OR EPL-1.0",
+      "source": "https://repo.maven.apache.org/maven2/com/h2database/h2/2.2.220/h2-2.2.220-sources.jar",
+      "reason": "Source headers document the dual license."
+    },
+    {
+      "name": "com.ibm.icu:icu4j",
+      "version": "61.1",
+      "license": "ICU",
+      "source": "https://repo.maven.apache.org/maven2/com/ibm/icu/icu4j/61.1/icu4j-61.1.pom"
+    },
+    {
+      "name": "com.sun.istack:istack-commons-runtime",
+      "version": "2.16",
+      "license": "CDDL-1.1",
+      "source": "https://repo.maven.apache.org/maven2/com/sun/istack/istack-commons/2.16/istack-commons-2.16.pom",
+      "reason": "Select the CDDL alternative declared by the parent POM."
+    },
+    {
+      "name": "com.sun.xml.fastinfoset:FastInfoset",
+      "version": "1.2.12",
+      "license": "Apache-2.0",
+      "source": "https://repo.maven.apache.org/maven2/com/sun/xml/fastinfoset/fastinfoset-project/1.2.12/fastinfoset-project-1.2.12.pom",
+      "reason": "License declared by the published POM or its parent."
+    },
+    {
+      "name": "io.dropwizard.metrics:metrics-core",
+      "version": "3.1.5",
+      "license": "Apache-2.0",
+      "source": "https://repo.maven.apache.org/maven2/io/dropwizard/metrics/metrics-parent/3.1.5/metrics-parent-3.1.5.pom",
+      "reason": "License declared by the published POM or its parent."
+    },
+    {
+      "name": "io.dropwizard.metrics:metrics-core",
+      "version": "3.2.5",
+      "license": "Apache-2.0",
+      "source": "https://repo.maven.apache.org/maven2/io/dropwizard/metrics/metrics-parent/3.2.5/metrics-parent-3.2.5.pom"
+    },
+    {
+      "name": "jakarta.annotation:jakarta.annotation-api",
+      "version": "1.3.5",
+      "license": "EPL-2.0",
+      "source": "https://repo.maven.apache.org/maven2/jakarta/annotation/jakarta.annotation-api/1.3.5/jakarta.annotation-api-1.3.5.jar",
+      "reason": "Select the non-GPL alternative documented in the artifact's META-INF license."
+    },
+    {
+      "name": "javax.activation:activation",
+      "version": "1.1.1",
+      "license": "CDDL-1.0",
+      "source": "https://repo.maven.apache.org/maven2/javax/activation/activation/1.1.1/activation-1.1.1.jar",
+      "reason": "Select the CDDL alternative in META-INF/LICENSE.txt."
+    },
+    {
+      "name": "javax.annotation:javax.annotation-api",
+      "version": "1.3.2",
+      "license": "CDDL-1.0",
+      "source": "https://repo.maven.apache.org/maven2/javax/annotation/javax.annotation-api/1.3.2/javax.annotation-api-1.3.2.jar",
+      "reason": "Select the non-GPL alternative documented in the artifact's META-INF license."
+    },
+    {
+      "name": "javax.mail:mail",
+      "version": "1.5.0-b01",
+      "license": "CDDL-1.0",
+      "source": "https://repo.maven.apache.org/maven2/javax/mail/mail/1.5.0-b01/mail-1.5.0-b01.jar",
+      "reason": "Select the CDDL alternative in META-INF/LICENSE.txt."
+    },
+    {
+      "name": "net.bytebuddy:byte-buddy",
+      "version": "1.12.10",
+      "license": "Apache-2.0 AND BSD-3-Clause",
+      "source": "https://repo.maven.apache.org/maven2/net/bytebuddy/byte-buddy/1.12.10/byte-buddy-1.12.10.jar",
+      "reason": "META-INF/LICENSE also identifies bundled ASM under BSD-3-Clause."
+    },
+    {
+      "name": "net.bytebuddy:byte-buddy",
+      "version": "1.12.23",
+      "license": "Apache-2.0 AND BSD-3-Clause",
+      "source": "https://repo.maven.apache.org/maven2/net/bytebuddy/byte-buddy/1.12.23/byte-buddy-1.12.23.jar",
+      "reason": "META-INF/LICENSE also identifies bundled ASM under BSD-3-Clause."
     },
     {
       "name": "net.bytebuddy:byte-buddy",
@@ -55,16 +209,235 @@
       "source": "https://repo.maven.apache.org/maven2/org/abego/treelayout/org.abego.treelayout.core/1.0.3/org.abego.treelayout.core-1.0.3.pom"
     },
     {
+      "name": "org.antlr:antlr-runtime",
+      "version": "3.5.2",
+      "license": "BSD-3-Clause",
+      "source": "https://www.antlr3.org/license.html"
+    },
+    {
+      "name": "org.antlr:antlr4",
+      "version": "4.8",
+      "license": "BSD-3-Clause",
+      "source": "https://github.com/antlr/antlr4/blob/4.8/LICENSE.txt"
+    },
+    {
+      "name": "org.antlr:antlr4-runtime",
+      "version": "4.8",
+      "license": "BSD-3-Clause",
+      "source": "https://github.com/antlr/antlr4/blob/4.8/LICENSE.txt"
+    },
+    {
+      "name": "org.antlr:ST4",
+      "version": "4.3",
+      "license": "BSD-3-Clause",
+      "source": "https://github.com/antlr/stringtemplate4/blob/4.3/LICENSE.txt"
+    },
+    {
+      "name": "org.apache.zookeeper:zookeeper",
+      "version": "3.6.0",
+      "license": "Apache-2.0",
+      "source": "https://repo.maven.apache.org/maven2/org/apache/zookeeper/parent/3.6.0/parent-3.6.0.pom",
+      "reason": "License declared by the published POM or its parent."
+    },
+    {
+      "name": "org.apache.zookeeper:zookeeper",
+      "version": "3.7.0",
+      "license": "Apache-2.0",
+      "source": "https://repo.maven.apache.org/maven2/org/apache/zookeeper/parent/3.7.0/parent-3.7.0.pom",
+      "reason": "License inherited from the parent POM."
+    },
+    {
+      "name": "org.apache.zookeeper:zookeeper-jute",
+      "version": "3.6.0",
+      "license": "Apache-2.0",
+      "source": "https://repo.maven.apache.org/maven2/org/apache/zookeeper/parent/3.6.0/parent-3.6.0.pom",
+      "reason": "License declared by the published POM or its parent."
+    },
+    {
+      "name": "org.apache.zookeeper:zookeeper-jute",
+      "version": "3.7.0",
+      "license": "Apache-2.0",
+      "source": "https://repo.maven.apache.org/maven2/org/apache/zookeeper/parent/3.7.0/parent-3.7.0.pom",
+      "reason": "License inherited from the parent POM."
+    },
+    {
+      "name": "org.aspectj:aspectjweaver",
+      "version": "1.9.7",
+      "license": "EPL-2.0",
+      "source": "https://repo.maven.apache.org/maven2/org/aspectj/aspectjweaver/1.9.7/aspectjweaver-1.9.7-sources.jar"
+    },
+    {
       "name": "org.glassfish:javax.json",
       "version": "1.0.4",
       "license": "CDDL-1.1",
       "source": "https://repo.maven.apache.org/maven2/org/glassfish/json/1.0.4/json-1.0.4.pom"
     },
     {
-      "name": "com.ibm.icu:icu4j",
-      "version": "61.1",
-      "license": "ICU",
-      "source": "https://repo.maven.apache.org/maven2/com/ibm/icu/icu4j/61.1/icu4j-61.1.pom"
+      "name": "org.javassist:javassist",
+      "version": "3.19.0-GA",
+      "license": "Apache-2.0",
+      "source": "https://repo.maven.apache.org/maven2/org/javassist/javassist/3.19.0-GA/javassist-3.19.0-GA-sources.jar",
+      "reason": "Source headers explicitly permit the Apache-2.0 alternative."
+    },
+    {
+      "name": "org.javassist:javassist",
+      "version": "3.28.0-GA",
+      "license": "Apache-2.0",
+      "source": "https://repo.maven.apache.org/maven2/org/javassist/javassist/3.28.0-GA/javassist-3.28.0-GA-sources.jar",
+      "reason": "Source headers explicitly allow Apache-2.0 as an alternative to MPL/LGPL."
+    },
+    {
+      "name": "org.javassist:javassist",
+      "version": "3.29.2-GA",
+      "license": "Apache-2.0",
+      "source": "https://repo.maven.apache.org/maven2/org/javassist/javassist/3.29.2-GA/javassist-3.29.2-GA-sources.jar",
+      "reason": "Source headers explicitly allow Apache-2.0 as an alternative to MPL/LGPL."
+    },
+    {
+      "name": "org.jboss.resteasy:jaxrs-api",
+      "version": "3.0.12.Final",
+      "license": "Apache-2.0",
+      "source": "https://repo.maven.apache.org/maven2/org/jboss/resteasy/resteasy-jaxrs-all/3.0.12.Final/resteasy-jaxrs-all-3.0.12.Final.pom",
+      "reason": "License declared by the published POM or its parent."
+    },
+    {
+      "name": "org.jboss.resteasy:resteasy-client",
+      "version": "3.0.12.Final",
+      "license": "Apache-2.0",
+      "source": "https://repo.maven.apache.org/maven2/org/jboss/resteasy/resteasy-jaxrs-all/3.0.12.Final/resteasy-jaxrs-all-3.0.12.Final.pom",
+      "reason": "License declared by the published POM or its parent."
+    },
+    {
+      "name": "org.jboss.resteasy:resteasy-jackson-provider",
+      "version": "3.0.12.Final",
+      "license": "Apache-2.0",
+      "source": "https://repo.maven.apache.org/maven2/org/jboss/resteasy/resteasy-jaxrs-all/3.0.12.Final/resteasy-jaxrs-all-3.0.12.Final.pom",
+      "reason": "License declared by the published POM or its parent."
+    },
+    {
+      "name": "org.jboss.resteasy:resteasy-jaxb-provider",
+      "version": "3.0.12.Final",
+      "license": "Apache-2.0",
+      "source": "https://repo.maven.apache.org/maven2/org/jboss/resteasy/resteasy-jaxrs-all/3.0.12.Final/resteasy-jaxrs-all-3.0.12.Final.pom",
+      "reason": "License declared by the published POM or its parent."
+    },
+    {
+      "name": "org.jboss.resteasy:resteasy-jaxrs",
+      "version": "3.0.12.Final",
+      "license": "Apache-2.0",
+      "source": "https://repo.maven.apache.org/maven2/org/jboss/resteasy/resteasy-jaxrs-all/3.0.12.Final/resteasy-jaxrs-all-3.0.12.Final.pom",
+      "reason": "License declared by the published POM or its parent."
+    },
+    {
+      "name": "org.jboss.resteasy:resteasy-multipart-provider",
+      "version": "3.0.12.Final",
+      "license": "Apache-2.0",
+      "source": "https://repo.maven.apache.org/maven2/org/jboss/resteasy/resteasy-jaxrs-all/3.0.12.Final/resteasy-jaxrs-all-3.0.12.Final.pom",
+      "reason": "License declared by the published POM or its parent."
+    },
+    {
+      "name": "org.jboss.resteasy:resteasy-netty4",
+      "version": "3.0.12.Final",
+      "license": "Apache-2.0",
+      "source": "https://repo.maven.apache.org/maven2/org/jboss/resteasy/resteasy-jaxrs-all/3.0.12.Final/resteasy-jaxrs-all-3.0.12.Final.pom",
+      "reason": "License declared by the published POM or its parent."
+    },
+    {
+      "name": "org.jboss.resteasy:resteasy-validator-provider-11",
+      "version": "3.0.12.Final",
+      "license": "Apache-2.0",
+      "source": "https://repo.maven.apache.org/maven2/org/jboss/resteasy/resteasy-jaxrs-all/3.0.12.Final/resteasy-jaxrs-all-3.0.12.Final.pom",
+      "reason": "License declared by the published POM or its parent."
+    },
+    {
+      "name": "org.jboss.spec.javax.annotation:jboss-annotations-api_1.1_spec",
+      "version": "1.0.1.Final",
+      "license": "CDDL-1.0",
+      "source": "https://repo.maven.apache.org/maven2/org/jboss/spec/javax/annotation/jboss-annotations-api_1.1_spec/1.0.1.Final/jboss-annotations-api_1.1_spec-1.0.1.Final-sources.jar",
+      "reason": "The source headers grant CDDL 1.0; select this alternative."
+    },
+    {
+      "name": "org.slf4j:jcl-over-slf4j",
+      "version": "1.7.25",
+      "license": "MIT",
+      "source": "https://repo.maven.apache.org/maven2/org/slf4j/slf4j-parent/1.7.25/slf4j-parent-1.7.25.pom"
+    },
+    {
+      "name": "org.slf4j:jul-to-slf4j",
+      "version": "1.7.25",
+      "license": "MIT",
+      "source": "https://repo.maven.apache.org/maven2/org/slf4j/slf4j-parent/1.7.25/slf4j-parent-1.7.25.pom"
+    },
+    {
+      "name": "org.slf4j:jul-to-slf4j",
+      "version": "1.7.36",
+      "license": "MIT",
+      "source": "https://www.slf4j.org/license.html"
+    },
+    {
+      "name": "org.slf4j:slf4j-api",
+      "version": "1.7.25",
+      "license": "MIT",
+      "source": "https://repo.maven.apache.org/maven2/org/slf4j/slf4j-parent/1.7.25/slf4j-parent-1.7.25.pom"
+    },
+    {
+      "name": "org.slf4j:slf4j-api",
+      "version": "1.7.32",
+      "license": "MIT",
+      "source": "https://www.slf4j.org/license.html"
+    },
+    {
+      "name": "org.slf4j:slf4j-api",
+      "version": "1.7.36",
+      "license": "MIT",
+      "source": "https://www.slf4j.org/license.html"
+    },
+    {
+      "name": "org.slf4j:slf4j-log4j12",
+      "version": "1.7.30",
+      "license": "MIT",
+      "source": "https://www.slf4j.org/license.html"
+    },
+    {
+      "name": "org.slf4j:slf4j-reload4j",
+      "version": "1.7.36",
+      "license": "MIT",
+      "source": "https://www.slf4j.org/license.html"
+    },
+    {
+      "name": "org.springframework.boot:spring-boot",
+      "version": "1.5.16.RELEASE",
+      "license": "Apache-2.0",
+      "source": "https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-dependencies/1.5.16.RELEASE/spring-boot-dependencies-1.5.16.RELEASE.pom",
+      "reason": "License declared by the published POM or its parent."
+    },
+    {
+      "name": "org.springframework.boot:spring-boot-autoconfigure",
+      "version": "1.5.16.RELEASE",
+      "license": "Apache-2.0",
+      "source": "https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-dependencies/1.5.16.RELEASE/spring-boot-dependencies-1.5.16.RELEASE.pom",
+      "reason": "License declared by the published POM or its parent."
+    },
+    {
+      "name": "org.springframework.boot:spring-boot-starter",
+      "version": "1.5.16.RELEASE",
+      "license": "Apache-2.0",
+      "source": "https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-dependencies/1.5.16.RELEASE/spring-boot-dependencies-1.5.16.RELEASE.pom",
+      "reason": "License declared by the published POM or its parent."
+    },
+    {
+      "name": "org.springframework.boot:spring-boot-starter-logging",
+      "version": "1.5.16.RELEASE",
+      "license": "Apache-2.0",
+      "source": "https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-dependencies/1.5.16.RELEASE/spring-boot-dependencies-1.5.16.RELEASE.pom",
+      "reason": "License declared by the published POM or its parent."
+    },
+    {
+      "name": "org.springframework.boot:spring-boot-starter-validation",
+      "version": "1.5.16.RELEASE",
+      "license": "Apache-2.0",
+      "source": "https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-dependencies/1.5.16.RELEASE/spring-boot-dependencies-1.5.16.RELEASE.pom",
+      "reason": "License declared by the published POM or its parent."
     }
   ],
   "excludes": [
@@ -88,6 +461,14 @@
       "recursive": false,
       "source": "https://www.apache.org/legal/resolved.html#optional",
       "reason": "Externally downloaded JDBC driver used only by the optional MySQL examples; not bundled in the source tree. GPL driver binaries must not be included in an ASF distribution."
+    },
+    {
+      "name": "net.jcip:jcip-annotations",
+      "version": "1.0",
+      "license": "CC-BY-2.5",
+      "source": "https://repo.maven.apache.org/maven2/net/jcip/jcip-annotations/1.0/jcip-annotations-1.0-sources.jar",
+      "reason": "CC-BY-2.5 is permitted as Category B for external binary dependencies by https://www.apache.org/legal/resolved.html#cc-by. License Eye does not model this ASF allowance; source is not bundled. Binary distributions must label and attribute Brian Goetz and Tim Peierls.",
+      "recursive": false
     }
   ]
 }

@@ -67,6 +67,11 @@
       <artifactId>rpc-sofa-boot-starter</artifactId>
       <version>6.0.4</version>
       <exclusions>
+        <!-- StAX is provided by Java 8; the obsolete duplicate has no license metadata. -->
+        <exclusion>
+          <groupId>javax.xml.bind</groupId>
+          <artifactId>jsr173_api</artifactId>
+        </exclusion>
         <exclusion>
           <artifactId>spring-beans</artifactId>
           <groupId>org.springframework</groupId>

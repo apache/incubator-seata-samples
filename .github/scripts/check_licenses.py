@@ -81,7 +81,17 @@ def check(root, pom, poms, license_eye):
         # License Eye writes dependency:tree to one file. Maven's recursive
         # reactor overwrites that file per module, so scan each POM with -N.
         wrapper = temporary / "mvn"
-        wrapper.write_text('#!/bin/sh\nexec "$SAMPLES_LICENSE_MAVEN" --non-recursive "$@"\n')
+        # Old parent POMs pin help-plugin versions without forceStdout support.
+        # License Eye otherwise treats an empty repository path as valid and
+        # reports every dependency as Unknown. Pin only this diagnostic goal.
+        wrapper.write_text(
+            '#!/bin/sh\n'
+            'if [ "$1" = "help:evaluate" ]; then\n'
+            '  shift\n'
+            '  set -- org.apache.maven.plugins:maven-help-plugin:3.5.1:evaluate "$@"\n'
+            'fi\n'
+            'exec "$SAMPLES_LICENSE_MAVEN" --non-recursive "$@"\n'
+        )
         wrapper.chmod(0o755)
         env = dict(os.environ, SAMPLES_LICENSE_MAVEN=maven)
         env["PATH"] = str(temporary) + os.pathsep + env["PATH"]

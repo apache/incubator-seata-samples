@@ -57,6 +57,10 @@ License Eye's shared dependency-tree output being overwritten by later reactor
 modules. Reactor siblings are installed first to make their artifacts available.
 New tracked POMs are included automatically.
 
+The Maven wrapper pins the help plugin used to locate the local repository:
+older parent POMs select versions without `forceStdout` support, which otherwise
+makes License Eye search an empty path and report every dependency as unknown.
+
 Run locally with Maven, Java 8 and License Eye 0.9.0 on PATH:
 
 ```sh
@@ -71,10 +75,19 @@ and dual licenses incorrectly interpreted as AND. Unknown or incompatible new
 dependencies still fail the check. Public-domain AOP Alliance 1.0 is recorded as
 a manual review rather than relabeled with a different license.
 
+The SOFARPC sample excludes the obsolete `javax.xml.bind:jsr173_api:1.0`
+transitive dependency, whose published artifact contains no license information.
+Its StAX API classes are already provided by the supported Java 8 runtime.
+
 This is a source-repository dependency check, not approval to distribute generated
 JARs or Docker images. The repository does not bundle downloaded dependencies.
 Category B licenses are allowed by this check because their source is not bundled;
 any binary distribution still needs the required license notices and conditions.
+In particular, SOFARPC downloads JCIP annotations 1.0, Copyright (c) 2005 Brian
+Goetz and Tim Peierls, under CC-BY-2.5 ([project](https://jcip.net/)). This is
+manually reviewed under the [ASF CC-BY conditions](https://www.apache.org/legal/resolved.html#cc-by),
+which License Eye does not model. Its source is not bundled; binary distributions
+must preserve attribution and prominently label its CC-BY licensing.
 
 MySQL Connector/J is downloaded externally for the optional MySQL examples.
 Its exact coordinates and versions are excluded from compatibility checks, with

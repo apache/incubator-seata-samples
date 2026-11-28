@@ -99,6 +99,14 @@ class LicenseCheckTest(unittest.TestCase):
                 check=True, capture_output=True, text=True,
             )
             self.assertEqual(result.stdout.splitlines(), ["--non-recursive", "dependency:tree"])
+            result = real_run(
+                ["mvn", "help:evaluate", "-Dexpression=settings.localRepository", "-q", "-DforceStdout"],
+                env=kwargs["env"], check=True, capture_output=True, text=True,
+            )
+            self.assertEqual(result.stdout.splitlines(), [
+                "--non-recursive", "org.apache.maven.plugins:maven-help-plugin:3.5.1:evaluate",
+                "-Dexpression=settings.localRepository", "-q", "-DforceStdout",
+            ])
 
         with patch("check_licenses.shutil.which", return_value=str(maven)), patch(
             "check_licenses.subprocess.run", side_effect=run_checker
