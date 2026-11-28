@@ -34,7 +34,7 @@ jobs:
             build_jdk: 8
             runtime_jdk_image: eclipse-temurin:8-jdk-alpine
             mysql_image: mysql:5.7
-            mysql_connector_version: 8.0.31
+            mysql_connector_version: 8.2.0
             platform: linux/amd64
             experimental: false
           - name: jdk11-mysql57-amd64
@@ -42,7 +42,7 @@ jobs:
             build_jdk: 11
             runtime_jdk_image: eclipse-temurin:11-jdk-alpine
             mysql_image: mysql:5.7
-            mysql_connector_version: 8.0.31
+            mysql_connector_version: 8.2.0
             platform: linux/amd64
             experimental: false
           - name: jdk17-mysql57-amd64
@@ -50,7 +50,7 @@ jobs:
             build_jdk: 17
             runtime_jdk_image: eclipse-temurin:17-jdk-alpine
             mysql_image: mysql:5.7
-            mysql_connector_version: 8.0.31
+            mysql_connector_version: 8.2.0
             platform: linux/amd64
             experimental: false
           - name: jdk11-mysql80-amd64
@@ -58,7 +58,7 @@ jobs:
             build_jdk: 11
             runtime_jdk_image: eclipse-temurin:11-jdk-alpine
             mysql_image: mysql:8.0
-            mysql_connector_version: 8.0.33
+            mysql_connector_version: 8.2.0
             platform: linux/amd64
             experimental: true
           - name: jdk17-mysql80-amd64
@@ -66,7 +66,7 @@ jobs:
             build_jdk: 17
             runtime_jdk_image: eclipse-temurin:17-jdk-alpine
             mysql_image: mysql:8.0
-            mysql_connector_version: 8.0.33
+            mysql_connector_version: 8.2.0
             platform: linux/amd64
             experimental: true
           - name: jdk17-mysql80-arm64
@@ -74,7 +74,7 @@ jobs:
             build_jdk: 17
             runtime_jdk_image: bellsoft/liberica-openjdk-alpine:17
             mysql_image: mysql:8.0
-            mysql_connector_version: 8.0.33
+            mysql_connector_version: 8.2.0
             platform: linux/arm64
             experimental: true
     steps:

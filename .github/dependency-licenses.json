@@ -103,6 +103,13 @@
       "reason": "License declared by the published POM or its parent."
     },
     {
+      "name": "com.fasterxml.jackson.datatype:jackson-datatype-jdk8",
+      "version": "2.18.12",
+      "license": "Apache-2.0",
+      "source": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/datatype/jackson-datatype-jdk8/2.18.12/jackson-datatype-jdk8-2.18.12.jar",
+      "reason": "The published JAR's META-INF/LICENSE declares Apache License 2.0."
+    },
+    {
       "name": "com.fasterxml.jackson.datatype:jackson-datatype-jsr310",
       "version": "2.13.3",
       "license": "Apache-2.0",
@@ -113,6 +120,19 @@
       "version": "2.13.5",
       "license": "Apache-2.0",
       "source": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/datatype/jackson-datatype-jsr310/2.13.5/jackson-datatype-jsr310-2.13.5-sources.jar"
+    },
+    {
+      "name": "com.fasterxml.jackson.datatype:jackson-datatype-jsr310",
+      "version": "2.18.12",
+      "license": "Apache-2.0",
+      "source": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/datatype/jackson-datatype-jsr310/2.18.12/jackson-datatype-jsr310-2.18.12.jar"
+    },
+    {
+      "name": "com.fasterxml.jackson.module:jackson-module-parameter-names",
+      "version": "2.18.12",
+      "license": "Apache-2.0",
+      "source": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/module/jackson-module-parameter-names/2.18.12/jackson-module-parameter-names-2.18.12.jar",
+      "reason": "The published JAR's META-INF/LICENSE declares Apache License 2.0."
     },
     {
       "name": "com.h2database:h2",
@@ -449,15 +469,8 @@
       "reason": "The authors dedicate AOP Alliance to the public domain; License Eye has no Public Domain compatibility entry. This is a manual license review, not a replacement license."
     },
     {
-      "name": "mysql:mysql-connector-java",
-      "version": "8.0.28",
-      "recursive": false,
-      "source": "https://www.apache.org/legal/resolved.html#optional",
-      "reason": "Externally downloaded JDBC driver used only by the optional MySQL examples; not bundled in the source tree. GPL driver binaries must not be included in an ASF distribution."
-    },
-    {
       "name": "com.mysql:mysql-connector-j",
-      "version": "8.0.31",
+      "version": "8.2.0",
       "recursive": false,
       "source": "https://www.apache.org/legal/resolved.html#optional",
       "reason": "Externally downloaded JDBC driver used only by the optional MySQL examples; not bundled in the source tree. GPL driver binaries must not be included in an ASF distribution."
