@@ -14,13 +14,14 @@
 # limitations under the License.
 
 name: Set up License Eye
-description: Install the verified Apache License Eye 0.9.0 Linux binary
+description: Install the verified Apache License Eye 0.9.0 Linux ARM64 binary
 runs:
   using: composite
   steps:
     - shell: bash
       run: |
         set -euo pipefail
+        test "$(uname -m)" = aarch64
         archive="$RUNNER_TEMP/skywalking-license-eye-0.9.0-bin.tgz"
         curl --fail --location --retry 3 \
           https://github.com/apache/skywalking-eyes/releases/download/v0.9.0/skywalking-license-eye-0.9.0-bin.tgz \

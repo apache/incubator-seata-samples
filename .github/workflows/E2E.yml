@@ -95,10 +95,6 @@ jobs:
       - name: Verify Docker Compose installation
         run: docker-compose --version
 
-      - name: Set up QEMU for cross-platform containers
-        if: matrix.platform != 'linux/amd64' && matrix.os == 'ubuntu-latest'
-        uses: docker/setup-qemu-action@v3
-
       - name: Check Docker environment
         run: |
           sudo systemctl status docker || true

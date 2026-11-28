@@ -23,6 +23,7 @@ The workflow checks ASF headers across the repository and separately checks the
 GitHub template's MIT attribution. It uses the Apache License Eye 0.9.0 release
 (commit a196742f472feaffafea537ce5a2a4c3c53a8de4), whose dependency checker propagates
 resolution errors. The release binary archive is verified with a pinned SHA-512.
+Its Linux executable is ARM64, so the license jobs use native ARM64 runners.
 
 ## Workflow provenance
 
