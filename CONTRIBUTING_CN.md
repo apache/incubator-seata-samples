@@ -138,7 +138,7 @@ git config --get user.name
 git config --get user.email
 ```
 
-* 提交pr时，请在'changes/'文件夹下的XXXmd文件中添加当前更改的简要说明
+* 请在拉取请求说明中写明涉及的示例和验证改动的方法。
 
 
 另外，在代码变更部分，我们建议所有贡献者阅读Seata的 [代码风格](#代码风格)。

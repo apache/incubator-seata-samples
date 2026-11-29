@@ -138,7 +138,7 @@ git config --get user.name
 git config --get user.email
 ```
 
-* when submitting pr, please add a brief description of the current changes to the X.X.X.md file under the 'changes/' folder
+* In the pull request description, name the affected sample and describe how you tested the change.
 
 
 In addition, in the code change part, we suggest that all contributors should read the [code style of Seata](#code-style).
