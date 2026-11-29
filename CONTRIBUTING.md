@@ -36,7 +36,7 @@ Security issues are always treated seriously. As our usual principle, we discour
 
 ## Reporting general issues
 
-To be honest, we regard every user of Seata as a very kind contributor. After experiencing Seata, you may have some feedback for the project. Then feel free to open an issue via [NEW ISSUE](https://github.com/apache/incubator-seata/issues/new/choose).
+To be honest, we regard every user of Seata as a very kind contributor. After experiencing Seata, you may have some feedback for the project. Then feel free to open an issue via [NEW ISSUE](https://github.com/apache/incubator-seata-samples/issues/new/choose).
 
 Since we collaborate project Seata in a distributed way, we appreciate **WELL-WRITTEN**, **DETAILED**, **EXPLICIT** issue reports. To make the communication more efficient, we wish everyone could search if your issue is an existing one in the searching list. If you find it existing, please add your details in comments under the existing issue instead of opening a brand new one.
 
@@ -85,45 +85,19 @@ Since you are ready to improve Seata with a PR, we suggest you could take a look
 
 ### Workspace Preparation
 
-To put forward a PR, we assume you have registered a GitHub ID. Then you could finish the preparation in the following steps:
+Fork [apache/incubator-seata-samples](https://github.com/apache/incubator-seata-samples) on GitHub. Clone your fork and add the Apache repository as its upstream. Replace YOUR-LOGIN with your GitHub username.
 
-1. **FORK** Seata to your repository. To make this work, you just need to click the button Fork in right-left of [apache/incubator-seata](https://github.com/apache/incubator-seata) main page. Then you will end up with your repository in `https://github.com/<your-username>/incubator-seata`, in which `your-username` is your GitHub username.
-
-1. **CLONE** your own repository to develop locally. Use `git clone git@github.com:<your-username>/incubator-seata.git` to clone repository to your local machine. Then you can create new branches to finish the change you wish to make.
-
-1. **Set Remote** upstream to be `git@github.com:apache/incubator-seata.git` using the following two commands:
-
-```bash
-git remote add upstream git@github.com:apache/incubator-seata.git
-git remote set-url --push upstream no-pushing
+```sh
+git clone https://github.com/YOUR-LOGIN/incubator-seata-samples.git
+cd incubator-seata-samples
+git remote add upstream https://github.com/apache/incubator-seata-samples.git
+git fetch upstream
+git switch -c my-change upstream/master
 ```
-
-With this remote setting, you can check your git remote configuration like this:
-
-```shell
-$ git remote -v
-origin     git@github.com:<your-username>/incubator-seata.git (fetch)
-origin     git@github.com:<your-username>/incubator-seata.git (push)
-upstream   git@github.com:apache/incubator-seata.git (fetch)
-upstream   no-pushing (push)
-```
-
-Adding this, we can easily synchronize local branches with upstream branches.
 
 ### Branch Definition
 
-Right now we assume every contribution via pull request is for [branch develop](https://github.com/apache/incubator-seata/tree/2.x) in Seata. Before contributing, be aware of branch definition would help a lot.
-
-As a contributor, keep in mind again that every contribution via pull request is for branch develop. While in project Seata, there are several other branches, we generally call them release branches(such as 0.6.0,0.6.1), feature branches, hotfix branches and master branch.
-
-When officially releasing a version, there will be a release branch and named with the version number. 
-
-After the release, we will merge the commit of the release branch into the master branch.
-
-When we find that there is a bug in a certain version, we will decide to fix it in a later version or fix it in a specific hotfix version. When we decide to fix the hotfix version, we will checkout the hotfix branch based on the corresponding release branch, perform code repair and verification, and merge it into the develop branch and the master branch.
-
-For larger features, we will pull out the feature branch for development and verification.
-
+Open your pull request against [the master branch of apache/incubator-seata-samples](https://github.com/apache/incubator-seata-samples/tree/master).
 
 ### Commit Rules
 

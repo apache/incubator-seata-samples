@@ -36,7 +36,7 @@
 
 ## 报告一般问题
 
-老实说，我们认为每一个 Seata 用户都是非常好的贡献者。在体验了 Seata 之后，您可能会对项目有一些反馈。那么随时可以通过 [NEW ISSUE](https://github.com/apache/incubator-seata/issues/new/choose) 来提交。
+老实说，我们认为每一个 Seata 用户都是非常好的贡献者。在体验了 Seata 之后，您可能会对项目有一些反馈。那么随时可以通过 [NEW ISSUE](https://github.com/apache/incubator-seata-samples/issues/new/choose) 来提交。
 
 由于我们通过分布式方式协作Seata，我们欣赏高质量，详细的，准确的问题报告。为了让沟通更高效，我们希望每个人都可以搜索下您的问题是否在搜索列表中。如果您发现它存在，请在现有问题评论中添加您的详细信息，而不是打开一个全新的问题。
 
@@ -85,45 +85,19 @@
 
 ### 工作区准备
 
-为了提出 PR，我们假设你已经注册了一个 GitHub ID。然后您可以通过以下步骤完成准备工作：
+在 GitHub 上 fork [apache/incubator-seata-samples](https://github.com/apache/incubator-seata-samples)。克隆自己的 fork，并将 Apache 仓库添加为上游。把下面的 YOUR-LOGIN 替换为你的 GitHub 用户名。
 
-1. **FORK** Seata 到您的仓库。要完成这项工作，您只需单击 [apache/incubator-seata](https://github.com/apache/incubator-seata) 主页右侧的 Fork 按钮。然后你将得到以你的仓库为路径的项目地址：`https://github.com/<your-username>/incubator-seata`，其中your-username是你的 GitHub 用户名。
-
-2. **克隆** 您自己的存储库以在本地开发. 使用 `git clone git@github.com:<your-username>/incubator-seata.git` 将存储库克隆到本地计算机。 然后您可以创建新分支来完成您希望进行的更改。
-
-3. **设置远程** 将上游设置为 `git@github.com:apache/incubator-seata.git` 使用以下两个命令：
-
-```bash
-git remote add upstream git@github.com:apache/incubator-seata.git
-git remote set-url --push upstream no-pushing
+```sh
+git clone https://github.com/YOUR-LOGIN/incubator-seata-samples.git
+cd incubator-seata-samples
+git remote add upstream https://github.com/apache/incubator-seata-samples.git
+git fetch upstream
+git switch -c my-change upstream/master
 ```
-
-使用此远程设置，您可以像这样检查您的 git 远程配置：
-
-```shell
-$ git remote -v
-origin     git@github.com:<your-username>/incubator-seata.git (fetch)
-origin     git@github.com:<your-username>/incubator-seata.git (push)
-upstream   git@github.com:apache/incubator-seata.git (fetch)
-upstream   no-pushing (push)
-```
-
-添加这个，我们可以轻松地将本地分支与上游分支同步。
 
 ### 分支定义
 
-现在我们假设通过拉取请求的每个贡献都是针对Seata 中的 [开发分支](https://github.com/apache/incubator-seata/tree/2.x) 。在贡献之前，请注意分支定义会很有帮助。
-
-作为贡献者，请再次记住，通过拉取请求的每个贡献都是针对分支开发的。而在Seata项目中，还有其他几个分支，我们一般称它们为release分支（如0.6.0、0.6.1）、feature分支、hotfix分支和master分支。
-
-当正式发布一个版本时，会有一个发布分支并以版本号命名。
-
-在发布之后，我们会将发布分支的提交合并到主分支中。
-
-当我们发现某个版本有bug时，我们会决定在以后的版本中修复它，或者在特定的hotfix版本中修复它。当我们决定修复hotfix版本时，我们会根据对应的release分支checkout hotfix分支，进行代码修复和验证，合并到开发分支和master分支。
-
-对于较大的功能，我们将拉出功能分支进行开发和验证。
-
+向 [apache/incubator-seata-samples 的 master 分支](https://github.com/apache/incubator-seata-samples/tree/master)提交针对本仓库的拉取请求。
 
 ### 提交规则
 
