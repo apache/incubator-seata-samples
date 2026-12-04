@@ -16,6 +16,11 @@
  */
 package org.apache.seata.action.impl;
 
+import java.io.UncheckedIOException;
+import java.net.SocketTimeoutException;
+import java.util.function.BooleanSupplier;
+import java.util.function.Supplier;
+
 import org.apache.seata.provider.action.InventoryAction;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
@@ -26,16 +31,45 @@ import org.slf4j.LoggerFactory;
 public class InventoryActionImpl implements InventoryAction {
 
     private static final Logger LOGGER = LoggerFactory.getLogger(InventoryActionImpl.class);
+    private static final int MAX_ATTEMPTS = 3;
+
+    private final InventoryAction commands;
+    private final InventoryLedger receipts;
+
+    public InventoryActionImpl(InventoryAction commands, InventoryLedger receipts) {
+        this.commands = commands;
+        this.receipts = receipts;
+    }
 
     @Override
     public boolean reduce(String businessKey, int count) {
-        LOGGER.info("reduce inventory succeed, count: " + count + ", businessKey:" + businessKey);
-        return true;
+        return confirm(businessKey, () -> commands.reduce(businessKey, count),
+                () -> receipts.findDeduction(businessKey, count));
     }
 
     @Override
     public boolean compensateReduce(String businessKey) {
-        LOGGER.info("compensate reduce inventory succeed, businessKey:" + businessKey);
-        return true;
+        return confirm(businessKey, () -> commands.compensateReduce(businessKey),
+                () -> receipts.findCompensation(businessKey));
+    }
+
+    private boolean confirm(String businessKey, BooleanSupplier command, Supplier<Boolean> lookup) {
+        for (int attempt = 1; ; attempt++) {
+            try {
+                return command.getAsBoolean();
+            } catch (UncheckedIOException timeout) {
+                if (!(timeout.getCause() instanceof SocketTimeoutException)) {
+                    throw timeout;
+                }
+                if (attempt == MAX_ATTEMPTS) {
+                    LOGGER.info("Checking the inventory receipt after {} timeouts for {}", attempt, businessKey);
+                    Boolean result = lookup.get();
+                    if (result == null) {
+                        throw timeout;
+                    }
+                    return result;
+                }
+            }
+        }
     }
 }

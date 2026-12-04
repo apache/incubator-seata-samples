@@ -61,6 +61,22 @@
 
     <bean id="balanceAction" class="org.apache.seata.action.impl.BalanceActionImpl"/>
 
-    <bean id="inventoryAction" class="org.apache.seata.action.impl.InventoryActionImpl"/>
+    <!-- Set saga.inventory.jdbcUrl to a file-backed H2 URL to retain receipts across sample runs. -->
+    <bean id="inventoryDataSource" class="org.h2.jdbcx.JdbcConnectionPool" factory-method="create"
+          destroy-method="dispose">
+        <constructor-arg value="#{systemProperties['saga.inventory.jdbcUrl'] ?: 'jdbc:h2:mem:saga_inventory'}"/>
+        <constructor-arg value="sa"/>
+        <constructor-arg value="sa"/>
+    </bean>
+    <jdbc:initialize-database data-source="inventoryDataSource">
+        <jdbc:script location="classpath:sql/inventory.sql"/>
+    </jdbc:initialize-database>
+    <bean id="inventoryLedger" class="org.apache.seata.action.impl.InventoryLedger">
+        <constructor-arg ref="inventoryDataSource"/>
+    </bean>
+    <bean id="inventoryAction" class="org.apache.seata.action.impl.InventoryActionImpl">
+        <constructor-arg ref="inventoryLedger"/>
+        <constructor-arg ref="inventoryLedger"/>
+    </bean>
 
 </beans>
