@@ -30,6 +30,9 @@ import org.springframework.util.Assert;
 import java.math.BigDecimal;
 import java.util.HashMap;
 import java.util.Map;
+import java.util.UUID;
+import java.util.concurrent.CountDownLatch;
+import java.util.concurrent.TimeUnit;
 
 import static org.apache.seata.e2e.E2EUtil.isInE2ETest;
 import static org.apache.seata.e2e.E2EUtil.writeE2EResFile;
@@ -55,15 +58,11 @@ public class SagaTransactionStarter {
 
     private static void transactionCommittedDemo(StateMachineEngine stateMachineEngine) {
 
-        Map<String, Object> startParams = new HashMap<>(3);
-        String businessKey = String.valueOf(System.currentTimeMillis());
-        startParams.put("businessKey", businessKey);
-        startParams.put("count", 10);
-        startParams.put("amount", new BigDecimal("100"));
+        String businessKey = UUID.randomUUID().toString();
 
         //sync test
         StateMachineInstance inst = stateMachineEngine.startWithBusinessKey("reduceInventoryAndBalance", null,
-                businessKey, startParams);
+                businessKey, orderParams(businessKey));
 
         Assert.isTrue(ExecutionStatus.SU.equals(inst.getStatus()),
                 "saga transaction execute failed. XID: " + inst.getId());
@@ -75,11 +74,8 @@ public class SagaTransactionStarter {
                 "saga transaction execute failed. XID: " + inst.getId());
 
         //async test
-        businessKey = String.valueOf(System.currentTimeMillis());
-        inst = stateMachineEngine.startWithBusinessKeyAsync("reduceInventoryAndBalance", null, businessKey, startParams,
-                CALL_BACK);
-
-        waitingForFinish(inst);
+        String asyncBusinessKey = UUID.randomUUID().toString();
+        inst = startAsyncAndAwait(stateMachineEngine, asyncBusinessKey, orderParams(asyncBusinessKey));
 
         Assert.isTrue(ExecutionStatus.SU.equals(inst.getStatus()),
                 "saga transaction execute failed. XID: " + inst.getId());
@@ -92,19 +88,12 @@ public class SagaTransactionStarter {
     }
 
     private static void transactionCompensatedDemo(StateMachineEngine stateMachineEngine) {
-        Map<String, Object> startParams = new HashMap<>(4);
-        String businessKey = String.valueOf(System.currentTimeMillis());
-        startParams.put("businessKey", businessKey);
-        startParams.put("count", 10);
-        startParams.put("amount", new BigDecimal("100"));
+        String businessKey = UUID.randomUUID().toString();
+        Map<String, Object> startParams = orderParams(businessKey);
         startParams.put("mockReduceBalanceFail", "true");
 
         //async test
-        businessKey = String.valueOf(System.currentTimeMillis());
-        StateMachineInstance inst = stateMachineEngine.startWithBusinessKeyAsync("reduceInventoryAndBalance", null, businessKey, startParams,
-                CALL_BACK);
-
-        waitingForFinish(inst);
+        StateMachineInstance inst = startAsyncAndAwait(stateMachineEngine, businessKey, startParams);
 
         Assert.isTrue(ExecutionStatus.SU.equals(inst.getCompensationStatus()),
                 "saga transaction compensate failed. XID: " + inst.getId());
@@ -115,34 +104,38 @@ public class SagaTransactionStarter {
         LOGGER.info("saga transaction compensate succeed. XID: " + inst.getId());
     }
 
-    private static final Object LOCK = new Object();
+    private static Map<String, Object> orderParams(String businessKey) {
+        Map<String, Object> startParams = new HashMap<>(4);
+        startParams.put("businessKey", businessKey);
+        startParams.put("count", 10);
+        startParams.put("amount", new BigDecimal("100"));
+        return startParams;
+    }
 
-    private static final AsyncCallback CALL_BACK = new AsyncCallback() {
-        @Override
-        public void onFinished(ProcessContext context, StateMachineInstance stateMachineInstance) {
-            synchronized (LOCK) {
-                LOCK.notifyAll();
+    private static StateMachineInstance startAsyncAndAwait(StateMachineEngine engine, String businessKey,
+                                                            Map<String, Object> params) {
+        CountDownLatch finished = new CountDownLatch(1);
+        AsyncCallback callback = new AsyncCallback() {
+            @Override
+            public void onFinished(ProcessContext context, StateMachineInstance instance) {
+                finished.countDown();
             }
-        }
 
-        @Override
-        public void onError(ProcessContext context, StateMachineInstance stateMachineInstance, Exception exp) {
-            synchronized (LOCK) {
-                LOCK.notifyAll();
+            @Override
+            public void onError(ProcessContext context, StateMachineInstance instance, Exception exp) {
+                finished.countDown();
             }
-        }
-    };
-
-    private static void waitingForFinish(StateMachineInstance inst) {
-        synchronized (LOCK) {
-            if (ExecutionStatus.RU.equals(inst.getStatus())) {
-                try {
-                    LOCK.wait();
-                } catch (InterruptedException e) {
-                    Thread.currentThread().interrupt();
-                    LOGGER.error("Thread was interrupted", e);
-                }
+        };
+        StateMachineInstance instance = engine.startWithBusinessKeyAsync(
+                "reduceInventoryAndBalance", null, businessKey, params, callback);
+        try {
+            if (!finished.await(60, TimeUnit.SECONDS)) {
+                throw new IllegalStateException("Timed out waiting for Saga completion: " + businessKey);
             }
+        } catch (InterruptedException e) {
+            Thread.currentThread().interrupt();
+            throw new IllegalStateException("Interrupted while waiting for Saga completion: " + businessKey, e);
         }
+        return instance;
     }
 }
